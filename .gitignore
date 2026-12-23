@@ -1,0 +1,9 @@
+# Blender backup files
+*.blend1
+*.blend2
+
+# Agent and editor state
+.freebuff/
+.vscode/
+__pycache__/
+*.pyc
